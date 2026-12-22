@@ -41,6 +41,7 @@
 ## X-Category: Map
 ## X-Credits: Dan Gilbert, Lothaer, Dynaletik, dubcat
 ## X-Date: @project-date-iso@
+## X-License: GPL-2.0-or-later
 ## X-Website: https://www.curseforge.com/wow/addons/atlas-battlegrounds
 ## X-Curse-Project-ID: 32829
 ## X-WoWI-ID: 20397
